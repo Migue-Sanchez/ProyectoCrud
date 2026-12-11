@@ -1,0 +1,172 @@
+{
+  "competiciones": [
+    {
+      "nombre": "LaLiga",
+      "pais": "España",
+      "anioFundacion": 1935,
+      "tipo": "liga",
+      "activa": true,
+      "notas": "Primera división del fútbol español con 20 equipos.",
+      "caracteristicas": [
+        "VAR",
+        "Descensos",
+        "Clasificación Europea"
+      ],
+      "equiposParticipantes": [],
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "nombre": "Premier League",
+      "pais": "Inglaterra",
+      "anioFundacion": 1992,
+      "tipo": "liga",
+      "activa": true,
+      "caracteristicas": [
+        "VAR",
+        "Descensos",
+        "Clasificación Europea"
+      ],
+      "equiposParticipantes": [
+        "Real Madrid"
+      ],
+      "notas": "Liga inglesa, considerada una de las más competitivas del mundo."
+    },
+    {
+      "id": "LJ1QuJj0_8Y",
+      "nombre": "UEFA Europa League",
+      "pais": "Internacional",
+      "anioFundacion": 1955,
+      "tipo": "continental",
+      "activa": true,
+      "caracteristicas": [
+        "VAR",
+        "Fase Liga",
+        "Clasificación Europea",
+        "Eliminatoria Directa",
+        "Coeficiente UEFA"
+      ],
+      "equiposParticipantes": [],
+      "notas": ""
+    },
+    {
+      "nombre": "UEFA Conference League",
+      "pais": "Europa",
+      "anioFundacion": 2020,
+      "tipo": "continental",
+      "activa": true,
+      "notas": "nueva competicion",
+      "caracteristicas": [
+        "VAR",
+        "Fase Liga",
+        "Clasificación Europea",
+        "Coeficiente UEFA"
+      ],
+      "equiposParticipantes": [],
+      "id": "HtauCEqlL6c"
+    },
+    {
+      "nombre": "Mundial de clubes",
+      "pais": "FIFA",
+      "anioFundacion": 2025,
+      "tipo": "intercontinental",
+      "activa": true,
+      "caracteristicas": [
+        "VAR",
+        "Fase Liga",
+        "Eliminatoria Directa"
+      ],
+      "equiposParticipantes": [
+        "Real Madrid"
+      ],
+      "notas": "",
+      "id": "gQBidpR6SSQ"
+    },
+    {
+      "nombre": "Mundial",
+      "pais": "FIFA",
+      "anioFundacion": 1930,
+      "tipo": "selecciones",
+      "activa": true,
+      "caracteristicas": [
+        "VAR",
+        "Fase Liga",
+        "Eliminatoria Directa"
+      ],
+      "equiposParticipantes": [],
+      "notas": "",
+      "id": "1_Fl8LhlKYA"
+    },
+    {
+      "nombre": "Copa del Rey",
+      "pais": "España",
+      "anioFundacion": 1900,
+      "tipo": "copa",
+      "activa": true,
+      "caracteristicas": [
+        "VAR",
+        "Eliminatoria Directa"
+      ],
+      "equiposParticipantes": [
+        "Real Madrid"
+      ],
+      "notas": "",
+      "id": "N0I_rjNGCmo"
+    },
+    {
+      "nombre": "Calcio",
+      "pais": "Italia",
+      "anioFundacion": 1900,
+      "numeroEquipos": 20,
+      "tipo": "liga",
+      "confederacion": "UEFA",
+      "ultimoCampeon": "Napoles FC",
+      "activa": true,
+      "notas": "",
+      "caracteristicas": [],
+      "equiposParticipantes": [],
+      "id": "ZIIwJdaPmHQ"
+    },
+    {
+      "nombre": "BundesLiga",
+      "pais": "Alemania",
+      "anioFundacion": 1920,
+      "tipo": "liga",
+      "activa": true,
+      "notas": "0",
+      "caracteristicas": [
+        "VAR"
+      ],
+      "equiposParticipantes": [],
+      "id": "ZhASmQM_41s"
+    },
+    {
+      "nombre": "UEFA Champions League",
+      "pais": "Europa",
+      "anioFundacion": 1920,
+      "tipo": "continental",
+      "activa": true,
+      "notas": "Comopeticion europea",
+      "caracteristicas": [
+        "VAR"
+      ],
+      "equiposParticipantes": [],
+      "id": "AQBDHX_JdDA"
+    },
+    {
+      "nombre": "Ligue 1",
+      "pais": "Francia",
+      "anioFundacion": 1950,
+      "tipo": "liga",
+      "activa": true,
+      "notas": "Liga de Francia",
+      "caracteristicas": [
+        "VAR"
+      ],
+      "equiposParticipantes": [],
+      "id": "XneAqvc5Xlc"
+    }
+  ],
+  "equipos": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
